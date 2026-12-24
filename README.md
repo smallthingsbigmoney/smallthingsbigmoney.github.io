@@ -17,7 +17,7 @@ Sanghyuk Moon이 개발한 iOS 앱들의 **홈 소개, 개인정보 처리방침
 | **주차 여기** | `parkedhere` | https://smallthingsbigmoney.github.io/parkedhere/ | https://smallthingsbigmoney.github.io/parkedhere/support.html | O |
 | **지금 얼마!?** | `howmuch` | https://smallthingsbigmoney.github.io/howmuch/ | https://smallthingsbigmoney.github.io/howmuch/support.html | O |
 | **몇 퍼센트?** | `percentcalculator` | https://smallthingsbigmoney.github.io/percentcalculator/ | https://smallthingsbigmoney.github.io/percentcalculator/support.html | - |
-| **시계 박사** | `clockwhiz` | https://smallthingsbigmoney.github.io/clockwhiz/ | https://smallthingsbigmoney.github.io/clockwhiz/support.html | - |
+| **시계 박사** | `clockwhiz` | https://smallthingsbigmoney.github.io/clockwhiz/ | https://smallthingsbigmoney.github.io/clockwhiz/support.html | O |
 
 ---
 
