@@ -12,7 +12,7 @@
   1. `index.html` — 개인정보 처리방침 (Privacy Policy)
   2. `support.html` — 지원 페이지 (Support)
   3. `app-icon.png` — 앱 아이콘 (Light 모드 정사각형 PNG, 로딩 속도를 위해 **256×256 또는 512×512** 크기 권장)
-  4. `app-ads.txt` — **AdMob 광고를 사용하는 앱인 경우** 루트의 `app-ads.txt`를 그대로 복사
+- `app-ads.txt`는 저장소 루트(`/app-ads.txt`) 하나만 유지하며, 앱별 하위 폴더에는 복사하지 않습니다.
 
 ### App Store Connect 입력 URL 공식
 - **개인정보 처리방침 URL**: `https://smallthingsbigmoney.github.io/<app-slug>/`
@@ -26,8 +26,8 @@
 
 | 앱 유형 | 참고할 기준 폴더 | 주의 사항 |
 | --- | --- | --- |
-| **일반 앱 (AdMob 광고 O)** | `parkedhere/`, `gongyoungparking/` | 광고 섹션 + `app-ads.txt` 포함 |
-| **일반 앱 (광고 X / NoAds 출시)** | `barotodo/`, `percentcalculator/` | AdMob 광고 문구 및 `app-ads.txt` 제외 *(광고 SDK가 없는데 광고 안내가 있으면 심사 질문 사유)* |
+| **일반 앱 (AdMob 광고 O)** | `barotodo/`, `parkedhere/`, `gongyoungparking/` | 광고 섹션 포함 *(루트 `app-ads.txt` 공통 사용)* |
+| **일반 앱 (광고 X / NoAds 출시)** | `percentcalculator/` | AdMob 광고 문구 제외 *(광고 SDK가 없는데 광고 안내가 있으면 심사 질문 사유)* |
 | **어린이 / 교육 앱** | `clockwhiz/` | 아동 대상 처리(COPPA), 비맞춤형(문맥) 광고, 아동 개인정보 섹션 필수 |
 | **인앱 결제 / 구독 앱** *(추후 추가 시)* | 위 템플릿 + 결제 섹션 추가 | Apple App Store 결제 처리(결제 정보 미보관), 구독 해지·복원·환불(Apple 지원) 안내 추가 |
 
@@ -158,8 +158,8 @@
 
 ## 8. AdMob `app-ads.txt` 규칙
 
-- AdMob 크롤러는 App Store Connect의 **지원 URL 또는 마케팅 URL의 루트 도메인**(`https://smallthingsbigmoney.github.io/app-ads.txt`)을 확인합니다.
-- 따라서 루트 `app-ads.txt`가 항상 최신 퍼블리셔 ID를 유지해야 하며, AdMob을 쓰는 앱 폴더에도 동일 파일을 보조 복사해 둡니다.
+- AdMob 크롤러는 App Store Connect의 **지원 URL 또는 마케팅 URL의 루트 도메인**(`https://smallthingsbigmoney.github.io/app-ads.txt`)만 확인합니다.
+- 따라서 **루트 `app-ads.txt` 하나만** 최신 퍼블리셔 ID로 유지하며, 같은 AdMob 계정을 쓰는 새 앱을 추가할 때 하위 폴더에 `app-ads.txt`를 복사하거나 파일을 갱신할 필요가 없습니다.
 - AdMob을 쓰지 않는 앱(또는 `NoAds` 배포)에는 개인정보 처리방침에서 광고 섹션을 제외합니다.
 
 ---
@@ -198,7 +198,7 @@ python3 -m http.server 8000
 
 ### 최종 체크리스트
 - [ ] `<app-slug>/index.html`, `<app-slug>/support.html`, `<app-slug>/app-icon.png` 생성 완료
-- [ ] AdMob 사용 앱인 경우 `<app-slug>/app-ads.txt` 복사 및 루트 `app-ads.txt` 확인
+- [ ] AdMob 사용 앱인 경우 루트 `app-ads.txt` 존재 여부 확인 *(하위 폴더 복사 불필요)*
 - [ ] `<head>`의 `description`, `title`, `favicon(app-icon.png)`이 새 앱으로 교체되었는지 확인
 - [ ] 루트 `index.html`의 `ko` / `en` / `ja` 3개 블록 모두에 앱 카드 추가 완료
 - [ ] 상세 페이지의 `ko` / `en` / `ja` 3개 블록과 `data-title` 모두 일치 확인
