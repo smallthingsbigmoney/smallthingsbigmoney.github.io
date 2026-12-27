@@ -18,7 +18,7 @@
           <img class="app-icon" src="app-icon.png" alt="바로 할 일 앱 아이콘" width="56" height="56">
           <div class="brand-text">
             <p class="app-name" lang="ko">바로 할 일</p>
-            <p class="app-tag">잠금화면 투두 앱</p>
+            <p class="app-tag">잠금화면·위젯 투두 앱</p>
           </div>
           <a class="store-link" href="https://apps.apple.com/kr/app/id6792196850">App Store</a>
         </div>
@@ -31,67 +31,72 @@
       <main>
         <div class="intro">
           <h1>개인정보 처리방침</h1>
-          <p class="lead">바로 할 일은 사용자의 할 일을 잠금화면에서 빠르게 확인하고 관리할 수 있도록 돕는 앱입니다. 사용자가 선택한 저장 방식에 필요한 정보만 기기와 Apple 미리 알림에서 처리합니다.</p>
-          <p class="meta">시행일 2026년 7월 18일 · 운영자 Sanghyuk Moon</p>
+          <p class="lead">바로 할 일은 사용자의 할 일을 잠금화면과 홈 화면 위젯에서 빠르게 확인하고 관리할 수 있도록 돕는 앱입니다. 할 일 데이터는 기기와 Apple 미리 알림에서만 처리하며, 앱에는 Google AdMob 광고가 표시됩니다.</p>
+          <p class="meta">시행일 2026년 12월 28일 · 운영자 Sanghyuk Moon</p>
         </div>
 
         <section>
           <h2>한눈에 보기</h2>
-          <p>앱에는 회원가입, 광고, 사용자 추적, 분석 도구가 없습니다. 개발자는 사용자의 할 일 내용을 별도 서버로 전송하거나 직접 수집하지 않습니다.</p>
+          <p>앱에는 회원가입이나 로그인이 없으며, 개발자는 사용자의 할 일 내용을 별도 서버로 전송하거나 직접 수집하지 않습니다. 다만 무료 서비스 제공을 위해 앱 내 배너 광고에 Google AdMob이 사용됩니다.</p>
           <p class="notice">Apple 미리 알림 연결은 선택 사항입니다. 연결하지 않으면 할 일은 이 앱의 기기 내 저장 공간에만 저장됩니다.</p>
         </section>
         <section>
           <h2>1. 앱에서 처리하는 정보</h2>
-          <p>앱 기능 제공을 위해 다음 정보가 사용될 수 있습니다.</p>
+          <p>앱 기능 제공을 위해 다음 정보가 기기 내부에서 사용될 수 있습니다.</p>
           <ul>
-            <li>사용자가 입력한 할 일 제목, 완료 상태와 목록 순서</li>
-            <li>사용자가 설정한 목록 제목과 앱 사용 방식</li>
-            <li>Live Activity 시작 시각과 알림 설정 상태</li>
+            <li>사용자가 입력한 할 일 제목, 메모, 마감 날짜·시간, 생성 시간, 완료 상태와 목록 순서·정렬 방식</li>
+            <li>사용자가 설정한 목록 이름, 표시 항목 설정(생성 시간·메모·마감 날짜), 잠금화면·위젯 스타일(글자 크기·배경 스타일·Live Activity 사용 여부)</li>
+            <li>Live Activity 시작 시각, 매일 브리핑 알림 시간 및 앱 아이콘 배지 설정 상태</li>
           </ul>
-          <p>위 정보는 할 일 목록 표시, 완료·수정·삭제, 잠금화면 Live Activity 갱신과 종료 안내를 위해 사용됩니다.</p>
+          <p>위 정보는 할 일 목록 표시와 편집, 잠금화면 Live Activity 및 홈 화면 위젯 갱신, 매일 브리핑 로컬 알림·종료 안내와 배지 표시를 위해 사용됩니다.</p>
         </section>
         <section>
           <h2>2. 저장 방식</h2>
           <h3>이 앱만 사용하는 경우</h3>
           <p>할 일과 앱 설정은 사용자의 기기 내 App Group 저장 공간에 저장됩니다. 개발자가 운영하는 서버로 전송되지 않습니다.</p>
           <h3>Apple 미리 알림과 연결한 경우</h3>
-          <p>사용자가 권한을 허용하면 EventKit을 통해 Apple 미리 알림의 할 일을 읽고, 추가하고, 수정하고, 완료하거나 삭제합니다. iCloud 동기화 여부와 보관 방식은 사용자의 Apple 계정 및 기기 설정을 따릅니다.</p>
+          <p>사용자가 권한을 허용하면 EventKit을 통해 Apple 미리 알림의 할 일(제목, 메모, 마감 날짜·시간, 알람 포함)을 읽고, 추가하고, 수정하고, 완료하거나 삭제합니다. iCloud 동기화 여부와 보관 방식은 사용자의 Apple 계정 및 기기 설정을 따릅니다.</p>
         </section>
         <section>
           <h2>3. 사용하는 권한</h2>
           <dl class="details">
             <dt>미리 알림</dt>
-            <dd>Apple 미리 알림 연결을 선택했을 때 할 일을 동기화하기 위해 사용합니다.</dd>
+            <dd>Apple 미리 알림 연결을 선택했을 때 할 일 목록을 동기화하기 위해 사용합니다.</dd>
             <dt>알림</dt>
-            <dd>Live Activity가 종료되기 전에 기기 내부의 로컬 알림으로 안내하기 위해 사용합니다.</dd>
+            <dd>매일 브리핑 로컬 알림, Live Activity 종료 전 안내 알림, 앱 아이콘 배지(남은 할 일 개수) 표시를 위해 사용합니다.</dd>
             <dt>Live Activities</dt>
-            <dd>잠금화면과 Dynamic Island에 할 일 목록을 표시하고 완료 처리를 제공하기 위해 사용합니다.</dd>
+            <dd>잠금화면과 Dynamic Island에 할 일 목록을 표시하고 완료 및 페이지 전환 처리를 제공하기 위해 사용합니다.</dd>
           </dl>
           <p>미리 알림과 알림 권한을 허용하지 않아도 앱 내부에 할 일을 저장해 사용할 수 있습니다.</p>
         </section>
         <section>
-          <h2>4. 외부 전송 및 제3자 서비스</h2>
-          <p>앱에는 광고 SDK, 분석 SDK 또는 사용자 추적 SDK가 포함되어 있지 않습니다. 앱 기능에는 Apple EventKit, ActivityKit, WidgetKit, App Intents 및 UserNotifications가 사용됩니다.</p>
+          <h2>4. 광고</h2>
+          <p>앱 목록 화면에 Google AdMob 배너 광고가 표시됩니다. 광고 제공과 성과 측정을 위해 Google이 기기 정보, IP 주소, 기기 식별자, 광고 조회 및 클릭 정보 등을 수집하고 처리할 수 있습니다. 사용자가 입력한 할 일 제목, 메모, 마감 일정 등 할 일 데이터는 광고에 사용되지 않으며 Google에 전달되지 않습니다. 앱은 다른 회사의 앱과 웹사이트에 걸친 추적 허용을 요청하지 않습니다. 자세한 내용은 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>과 <a href="https://policies.google.com/technologies/partner-sites">Google이 파트너의 사이트 또는 앱에서 정보를 사용하는 방식</a>을 참고해 주세요. Google의 광고 맞춤 설정은 <a href="https://adssettings.google.com/">Google 광고 설정</a>에서 관리할 수 있습니다.</p>
+        </section>
+        <section>
+          <h2>5. 외부 전송 및 제3자 서비스</h2>
+          <p>개발자는 사용자의 할 일 데이터와 설정을 외부 서버로 전송하거나 제3자에게 제공하지 않습니다. 앱에는 광고 제공 및 동의 관리를 위해 Google AdMob과 Google User Messaging Platform이 포함되며, 앱 기능에는 Apple EventKit, ActivityKit, WidgetKit, App Intents 및 UserNotifications가 사용됩니다.</p>
           <p>지원 페이지의 문의 버튼으로 사용자가 직접 메일을 보낸 경우, 보낸 메일 주소와 내용은 문의 답변을 위해서만 사용됩니다.</p>
         </section>
         <section>
-          <h2>5. 정보의 보관 및 삭제</h2>
+          <h2>6. 정보의 보관 및 삭제</h2>
           <ul>
             <li>앱 내부 저장 방식의 할 일은 사용자가 직접 삭제하거나 앱을 삭제하여 제거할 수 있습니다.</li>
             <li>Apple 미리 알림과 연결한 할 일은 Apple 미리 알림 앱에서도 확인하고 삭제할 수 있습니다.</li>
             <li>연결 상태에서 앱이 완료·수정·삭제한 내용은 Apple 미리 알림에도 반영됩니다.</li>
+            <li>광고 표시와 관련해 Google이 처리하는 데이터의 보관 및 삭제는 Google의 정책을 따릅니다.</li>
           </ul>
         </section>
         <section>
-          <h2>6. 아동의 개인정보</h2>
-          <p>앱은 아동의 개인정보를 의도적으로 수집하지 않으며, 개발자는 사용자의 할 일 내용을 직접 열람하거나 수집하지 않습니다.</p>
+          <h2>7. 아동의 개인정보</h2>
+          <p>앱은 아동을 대상으로 하지 않으며, 개발자는 아동의 개인정보를 의도적으로 수집하거나 사용자의 할 일 내용을 직접 열람하지 않습니다.</p>
         </section>
         <section>
-          <h2>7. 처리방침 변경</h2>
+          <h2>8. 처리방침 변경</h2>
           <p>앱 기능이나 관련 정책이 변경되면 이 페이지를 갱신하고 시행일을 변경합니다. 중요한 변경 사항은 앱 또는 이 페이지를 통해 안내합니다.</p>
         </section>
         <section>
-          <h2>8. 문의</h2>
+          <h2>9. 문의</h2>
           <p>개인정보 처리방침 또는 앱 이용에 관한 문의는 <a href="support.html">지원 페이지</a>를 이용해 주세요.</p>
         </section>
       </main>
@@ -102,7 +107,7 @@
           <img class="app-icon" src="app-icon.png" alt="바로 할 일 app icon" width="56" height="56">
           <div class="brand-text">
             <p class="app-name" lang="ko">바로 할 일</p>
-            <p class="app-tag">Lock Screen to-do app</p>
+            <p class="app-tag">Lock Screen &amp; Widget to-do app</p>
           </div>
           <a class="store-link" href="https://apps.apple.com/kr/app/id6792196850">App Store</a>
         </div>
@@ -115,67 +120,72 @@
       <main>
         <div class="intro">
           <h1>Privacy Policy</h1>
-          <p class="lead">바로 할 일 (Baro To-Do) helps you check and manage your to-dos right from the Lock Screen. It processes only the information needed for the storage method you choose, on your device and in Apple Reminders.</p>
-          <p class="meta">Effective July 18, 2026 · Operated by Sanghyuk Moon</p>
+          <p class="lead">바로 할 일 (Baro To-Do) helps you check and manage your to-dos right from the Lock Screen and Home Screen widgets. Your to-do data is processed only on your device and in Apple Reminders, and the app displays ads from Google AdMob.</p>
+          <p class="meta">Effective December 28, 2026 · Operated by Sanghyuk Moon</p>
         </div>
 
         <section>
           <h2>At a glance</h2>
-          <p>The app has no sign-up, ads, user tracking, or analytics tools. The developer does not send your to-do content to any separate server or collect it directly.</p>
+          <p>The app has no sign-up or login, and the developer does not send your to-do content to any separate server or collect it directly. To keep the app free, Google AdMob is used to display banner ads inside the app.</p>
           <p class="notice">Connecting Apple Reminders is optional. If you don't connect it, your to-dos are stored only in this app's on-device storage.</p>
         </section>
         <section>
           <h2>1. Information the app processes</h2>
-          <p>The following information may be used to provide the app's features.</p>
+          <p>The following information may be processed on your device to provide the app's features.</p>
           <ul>
-            <li>To-do titles you enter, their completion status, and list order</li>
-            <li>The list title you set and how you chose to use the app</li>
-            <li>Live Activity start time and notification settings</li>
+            <li>To-do titles, notes, due dates and times, creation dates, completion status, list order, and sort preference</li>
+            <li>The list title you set, display options (creation time, notes, due dates), and Lock Screen / widget styling (font size, background style, Live Activity toggle)</li>
+            <li>Live Activity start time, daily briefing notification time, and app icon badge settings</li>
           </ul>
-          <p>This information is used to display your to-do list, to complete, edit, and delete items, and to update the Lock Screen Live Activity and notify you before it ends.</p>
+          <p>This information is used to display and edit your to-do list, update the Lock Screen Live Activity and Home Screen widgets, deliver daily briefing and activity-end local notifications, and show the app icon badge.</p>
         </section>
         <section>
           <h2>2. How data is stored</h2>
           <h3>When you use this app only</h3>
           <p>Your to-dos and app settings are stored in the App Group storage on your device. They are not sent to any server operated by the developer.</p>
           <h3>When connected to Apple Reminders</h3>
-          <p>If you grant permission, the app uses EventKit to read, add, edit, complete, and delete to-dos in Apple Reminders. Whether they sync with iCloud and how they are kept depends on your Apple Account and device settings.</p>
+          <p>If you grant permission, the app uses EventKit to read, add, edit, complete, and delete to-dos (including titles, notes, due dates/times, and alarms) in Apple Reminders. Whether they sync with iCloud and how they are kept depends on your Apple Account and device settings.</p>
         </section>
         <section>
           <h2>3. Permissions used</h2>
           <dl class="details">
             <dt>Reminders</dt>
-            <dd>Used to sync to-dos when you choose to connect Apple Reminders.</dd>
+            <dd>Used to sync your to-dos when you choose to connect Apple Reminders.</dd>
             <dt>Notifications</dt>
-            <dd>Used to send an on-device local notification before a Live Activity ends.</dd>
+            <dd>Used to send on-device daily briefing notifications, send a notice before a Live Activity ends, and display the remaining task count on the app icon badge.</dd>
             <dt>Live Activities</dt>
-            <dd>Used to show your to-do list on the Lock Screen and Dynamic Island and let you mark items as done.</dd>
+            <dd>Used to show your to-do list on the Lock Screen and Dynamic Island and let you mark items as done or turn pages.</dd>
           </dl>
           <p>You can still save and use to-dos inside the app without granting Reminders or notification permissions.</p>
         </section>
         <section>
-          <h2>4. External transfer and third-party services</h2>
-          <p>The app contains no advertising, analytics, or user-tracking SDKs. Its features use Apple EventKit, ActivityKit, WidgetKit, App Intents, and UserNotifications.</p>
+          <h2>4. Advertising</h2>
+          <p>A Google AdMob banner ad is shown in the app's list view. To deliver ads and measure their performance, Google may collect and process information such as device information, IP address, device identifiers, and ad views and taps. Your to-do titles, notes, due dates, and other task data are not used for advertising and are not shared with Google. The app does not ask for permission to track you across other companies' apps and websites. For details, see the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites or apps that use its services</a>. You can manage Google's ad personalization in <a href="https://adssettings.google.com/">Google Ads Settings</a>.</p>
+        </section>
+        <section>
+          <h2>5. External transfer and third-party services</h2>
+          <p>The developer does not send your to-do data or settings to external servers or share them with third parties. The app includes Google AdMob and Google User Messaging Platform for ad delivery and consent management, and uses Apple EventKit, ActivityKit, WidgetKit, App Intents, and UserNotifications for app features.</p>
           <p>If you email us using the contact button on the support page, your email address and message are used only to answer your inquiry.</p>
         </section>
         <section>
-          <h2>5. Retention and deletion</h2>
+          <h2>6. Retention and deletion</h2>
           <ul>
             <li>To-dos stored inside the app can be removed by deleting them yourself or by deleting the app.</li>
             <li>To-dos connected to Apple Reminders can also be viewed and deleted in the Apple Reminders app.</li>
             <li>While connected, anything the app completes, edits, or deletes is also reflected in Apple Reminders.</li>
+            <li>Retention and deletion of ad-related data processed by Google are governed by Google's policies.</li>
           </ul>
         </section>
         <section>
-          <h2>6. Children's privacy</h2>
-          <p>The app does not knowingly collect personal information from children, and the developer does not view or collect your to-do content.</p>
+          <h2>7. Children's privacy</h2>
+          <p>The app is not directed at children, and the developer does not knowingly collect personal information from children or view your to-do content.</p>
         </section>
         <section>
-          <h2>7. Changes to this policy</h2>
+          <h2>8. Changes to this policy</h2>
           <p>If the app's features or related policies change, this page will be updated along with its effective date. Important changes will be announced in the app or on this page.</p>
         </section>
         <section>
-          <h2>8. Contact</h2>
+          <h2>9. Contact</h2>
           <p>For questions about this privacy policy or the app, please use the <a href="support.html">support page</a>.</p>
         </section>
       </main>
@@ -186,7 +196,7 @@
           <img class="app-icon" src="app-icon.png" alt="바로 할 일 アプリアイコン" width="56" height="56">
           <div class="brand-text">
             <p class="app-name" lang="ko">바로 할 일</p>
-            <p class="app-tag">ロック画面ToDoアプリ</p>
+            <p class="app-tag">ロック画面・ウィジェットToDoアプリ</p>
           </div>
           <a class="store-link" href="https://apps.apple.com/kr/app/id6792196850">App Store</a>
         </div>
@@ -199,67 +209,72 @@
       <main>
         <div class="intro">
           <h1>プライバシーポリシー</h1>
-          <p class="lead">바로 할 일（すぐやること）は、ロック画面でToDoをすばやく確認・管理できるアプリです。選択した保存方法に必要な情報のみを、デバイスとAppleのリマインダーで処理します。</p>
-          <p class="meta">施行日 2026年7月18日 · 運営者 Sanghyuk Moon</p>
+          <p class="lead">바로 할 일（すぐやること）は、ロック画面やホーム画面のウィジェットでToDoをすばやく確認・管理できるアプリです。ToDoデータはデバイスとAppleのリマインダーでのみ処理され、アプリ内にはGoogle AdMobの広告が表示されます。</p>
+          <p class="meta">施行日 2026年12月28日 · 運営者 Sanghyuk Moon</p>
         </div>
 
         <section>
           <h2>概要</h2>
-          <p>本アプリには、会員登録、広告、ユーザートラッキング、解析ツールはありません。開発者がToDoの内容を別のサーバーに送信したり、直接収集したりすることはありません。</p>
+          <p>本アプリには会員登録やログイン機能がなく、開発者がToDoの内容を別のサーバーに送信したり、直接収集したりすることはありません。ただし、無料で提供するため、アプリ内のバナー広告にGoogle AdMobを使用しています。</p>
           <p class="notice">Appleのリマインダーとの連携は任意です。連携しない場合、ToDoは本アプリのデバイス内ストレージにのみ保存されます。</p>
         </section>
         <section>
           <h2>1. アプリが処理する情報</h2>
-          <p>アプリの機能を提供するために、次の情報が使用されることがあります。</p>
+          <p>アプリの機能を提供するために、次の情報がデバイス内で使用されることがあります。</p>
           <ul>
-            <li>入力したToDoのタイトル、完了状態、リストの順序</li>
-            <li>設定したリストのタイトルとアプリの利用方法</li>
-            <li>ライブアクティビティの開始時刻と通知の設定状態</li>
+            <li>入力したToDoのタイトル、メモ、期限の日時、作成日時、完了状態、リストの順序・並び替え設定</li>
+            <li>設定したリスト名、表示項目の設定（作成日時・メモ・期限）、ロック画面・ウィジェットのスタイル設定（文字サイズ・背景スタイル・ライブアクティビティのオン／オフ）</li>
+            <li>ライブアクティビティの開始時刻、毎日のブリーフィング通知時刻、アプリアイコンのバッジ設定状態</li>
           </ul>
-          <p>これらの情報は、ToDoリストの表示、完了・編集・削除、ロック画面のライブアクティビティの更新と終了のお知らせのために使用されます。</p>
+          <p>これらの情報は、ToDoリストの表示・編集、ロック画面のライブアクティビティやホーム画面ウィジェットの更新、毎日のブリーフィング通知・終了のお知らせ・バッジ表示のために使用されます。</p>
         </section>
         <section>
           <h2>2. 保存方法</h2>
           <h3>このアプリのみを使う場合</h3>
           <p>ToDoとアプリの設定は、デバイス内のApp Groupストレージに保存されます。開発者が運営するサーバーには送信されません。</p>
           <h3>Appleのリマインダーと連携した場合</h3>
-          <p>アクセスを許可すると、EventKitを通じてAppleのリマインダーのToDoを読み込み、追加、編集、完了、削除します。iCloud同期の有無や保存方法は、お使いのAppleアカウントとデバイスの設定に従います。</p>
+          <p>アクセスを許可すると、EventKitを通じてAppleのリマインダーのToDo（タイトル、メモ、期限の日時、アラームを含む）を読み込み、追加、編集、完了、削除します。iCloud同期の有無や保存方法は、お使いのAppleアカウントとデバイスの設定に従います。</p>
         </section>
         <section>
           <h2>3. 使用する権限</h2>
           <dl class="details">
             <dt>リマインダー</dt>
-            <dd>Appleのリマインダーとの連携を選択した場合に、ToDoを同期するために使用します。</dd>
+            <dd>Appleのリマインダーとの連携を選択した場合に、ToDoリストを同期するために使用します。</dd>
             <dt>通知</dt>
-            <dd>ライブアクティビティが終了する前に、デバイス内のローカル通知でお知らせするために使用します。</dd>
+            <dd>毎日のブリーフィング通知、ライブアクティビティ終了前のお知らせ通知、アプリアイコンのバッジ（残りのToDo件数）表示に使用します。</dd>
             <dt>ライブアクティビティ</dt>
-            <dd>ロック画面とDynamic IslandにToDoリストを表示し、完了操作を行えるようにするために使用します。</dd>
+            <dd>ロック画面とDynamic IslandにToDoリストを表示し、完了操作やページ切り替えを行えるようにするために使用します。</dd>
           </dl>
           <p>リマインダーと通知の権限を許可しなくても、アプリ内にToDoを保存して利用できます。</p>
         </section>
         <section>
-          <h2>4. 外部送信と第三者サービス</h2>
-          <p>本アプリには、広告SDK、解析SDK、ユーザートラッキングSDKは含まれていません。アプリの機能にはApple EventKit、ActivityKit、WidgetKit、App Intents、UserNotificationsを使用しています。</p>
+          <h2>4. 広告</h2>
+          <p>アプリのリスト画面にGoogle AdMobのバナー広告が表示されます。広告の配信と効果測定のために、Googleがデバイス情報、IPアドレス、デバイス識別子、広告の表示・タップに関する情報などを収集・処理する場合があります。入力されたToDoのタイトル、メモ、期限などのデータが広告に利用されたり、Googleに提供されたりすることはありません。本アプリは、他社のアプリやウェブサイトを横断したトラッキングの許可を求めません。詳しくは<a href="https://policies.google.com/privacy">Googleのプライバシーポリシー</a>および<a href="https://policies.google.com/technologies/partner-sites">Googleのサービスを使用するサイトやアプリから収集した情報のGoogleによる使用</a>をご覧ください。Googleによる広告のパーソナライズは<a href="https://adssettings.google.com/">Google 広告設定</a>で管理できます。</p>
+        </section>
+        <section>
+          <h2>5. 外部送信と第三者サービス</h2>
+          <p>開発者は、ToDoデータや設定を外部サーバーへ送信したり第三者に提供したりしません。本アプリには広告配信と同意管理のためにGoogle AdMobおよびGoogle User Messaging Platformが含まれ、アプリの機能にはApple EventKit、ActivityKit、WidgetKit、App Intents、UserNotificationsを使用しています。</p>
           <p>サポートページのお問い合わせボタンからメールを送信された場合、メールアドレスと内容はお問い合わせへの回答のためにのみ使用します。</p>
         </section>
         <section>
-          <h2>5. 情報の保管と削除</h2>
+          <h2>6. 情報の保管と削除</h2>
           <ul>
             <li>アプリ内に保存されたToDoは、ご自身で削除するか、アプリを削除することで消去できます。</li>
             <li>Appleのリマインダーと連携したToDoは、リマインダーアプリでも確認・削除できます。</li>
             <li>連携中にアプリで完了・編集・削除した内容は、Appleのリマインダーにも反映されます。</li>
+            <li>広告表示に関連してGoogleが処理するデータの保管と削除は、Googleのポリシーに従います。</li>
           </ul>
         </section>
         <section>
-          <h2>6. お子様の個人情報</h2>
-          <p>本アプリはお子様の個人情報を意図的に収集しません。また、開発者がToDoの内容を閲覧・収集することはありません。</p>
+          <h2>7. お子様の個人情報</h2>
+          <p>本アプリはお子様を対象としておらず、開発者がお子様の個人情報を意図的に収集したり、ToDoの内容を閲覧したりすることはありません。</p>
         </section>
         <section>
-          <h2>7. ポリシーの変更</h2>
+          <h2>8. ポリシーの変更</h2>
           <p>アプリの機能や関連ポリシーが変更された場合は、このページを更新し、施行日を変更します。重要な変更は、アプリまたはこのページでお知らせします。</p>
         </section>
         <section>
-          <h2>8. お問い合わせ</h2>
+          <h2>9. お問い合わせ</h2>
           <p>プライバシーポリシーやアプリのご利用に関するお問い合わせは、<a href="support.html">サポートページ</a>をご利用ください。</p>
         </section>
       </main>
