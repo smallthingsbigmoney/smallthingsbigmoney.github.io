@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "brand": {
+    "title": "small things,\nbig money.",
+    "subtitle": {
+      "ko": "일상의 작은 불편을 가볍게 해결하는 앱을 만듭니다.",
+      "en": "Making simple apps that solve small everyday inconveniences.",
+      "ja": "日常の小さな不便を軽やかに解決するアプリを作っています。"
+    },
+    "threadsHandle": "@sanghy.uk",
+    "threadsURL": "https://www.threads.com/@sanghy.uk",
+    "supportEmail": "smallthings.bigmoney@gmail.com"
+  },
+  "apps": [
+    {
+      "id": "barotodo",
+      "enabled": true,
+      "appStoreID": 6792196850,
+      "appStoreURL": "https://apps.apple.com/kr/app/id6792196850",
+      "iconURL": "https://smallthingsbigmoney.github.io/barotodo/app-icon.png",
+      "bundledIconName": "AppIconBaroTodo",
+      "name": {
+        "ko": "바로 할 일",
+        "en": "바로 할 일",
+        "ja": "바로 할 일"
+      },
+      "subtitle": {
+        "ko": "잠금화면·위젯 투두 앱",
+        "en": "Lock Screen & Widget to-do app",
+        "ja": "ロック画面・ウィジェットToDoアプリ"
+      }
+    },
+    {
+      "id": "parkedhere",
+      "enabled": true,
+      "appStoreID": 6792790492,
+      "appStoreURL": "https://apps.apple.com/app/id6792790492",
+      "iconURL": "https://smallthingsbigmoney.github.io/parkedhere/app-icon.png",
+      "bundledIconName": "AppIconParkedHere",
+      "name": {
+        "ko": "주차 여기",
+        "en": "Parked Here",
+        "ja": "駐車ココ"
+      },
+      "subtitle": {
+        "ko": "사진으로 기억하는 주차 위치와 시간",
+        "en": "Remember where and when you parked, with a photo",
+        "ja": "写真で覚える駐車位置と時間"
+      }
+    },
+    {
+      "id": "clockwhiz",
+      "enabled": true,
+      "appStoreID": 6836292083,
+      "appStoreURL": "https://apps.apple.com/app/id6836292083",
+      "iconURL": "https://smallthingsbigmoney.github.io/clockwhiz/app-icon.png",
+      "bundledIconName": "AppIconClockWhiz",
+      "name": {
+        "ko": "시계 박사",
+        "en": "Clock Whiz",
+        "ja": "とけいはかせ"
+      },
+      "subtitle": {
+        "ko": "어린이를 위한 시계 읽기 교육 앱",
+        "en": "A learn-to-tell-time app for kids",
+        "ja": "こどものための時計の読み方学習アプリ"
+      }
+    },
+    {
+      "id": "percentcalculator",
+      "enabled": true,
+      "appStoreID": 6790330670,
+      "appStoreURL": "https://apps.apple.com/app/id6790330670",
+      "iconURL": "https://smallthingsbigmoney.github.io/percentcalculator/app-icon.png",
+      "bundledIconName": "AppIconPercentCalculator",
+      "name": {
+        "ko": "몇 퍼센트?",
+        "en": "몇 퍼센트?",
+        "ja": "몇 퍼센트?"
+      },
+      "subtitle": {
+        "ko": "생활 속 퍼센트 계산기",
+        "en": "An everyday percentage calculator",
+        "ja": "暮らしのパーセント計算機"
+      }
+    },
+    {
+      "id": "howmuch",
+      "enabled": true,
+      "appStoreID": 6780528556,
+      "appStoreURL": "https://apps.apple.com/kr/app/id6780528556",
+      "iconURL": "https://smallthingsbigmoney.github.io/howmuch/app-icon.png",
+      "bundledIconName": "AppIconHowMuch",
+      "name": {
+        "ko": "지금 얼마!?",
+        "en": "지금 얼마!?",
+        "ja": "지금 얼마!?"
+      },
+      "subtitle": {
+        "ko": "지금까지 번 급여를 실시간으로 확인",
+        "en": "See what you've earned so far, in real time",
+        "ja": "今までに稼いだ給与をリアルタイムで表示"
+      }
+    },
+    {
+      "id": "gongyoungparking",
+      "enabled": false,
+      "appStoreID": null,
+      "appStoreURL": null,
+      "iconURL": "https://smallthingsbigmoney.github.io/gongyoungparking/app-icon.png",
+      "bundledIconName": "AppIconGongyoungParking",
+      "languages": [
+        "ko"
+      ],
+      "name": {
+        "ko": "공영주차장",
+        "en": "공영주차장",
+        "ja": "공영주차장"
+      },
+      "subtitle": {
+        "ko": "내 주변 공영주차장 실시간 잔여 면수·요금 안내",
+        "en": "Nearby Korean public parking lots with real-time availability and fees",
+        "ja": "周辺の公営駐車場の空き状況・料金案内アプリ"
+      }
+    }
+  ]
+}
