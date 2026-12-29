@@ -1,8 +1,8 @@
 {
-  "version": 2,
+  "version": 3,
   "brand": {
     "title": "Sanghyuk Moon",
-    "avatarURL": "https://smallthingsbigmoney.github.io/assets/profile.jpg",
+    "avatarURL": "https://smallthingsbigmoney.github.io/assets/profile.jpg?v=2",
     "bundledAvatarName": "DeveloperAvatar",
     "subtitle": {
       "ko": "거창하진 않아도, 있으면 은근히 편하고 재밌는 앱을 만듭니다.",
