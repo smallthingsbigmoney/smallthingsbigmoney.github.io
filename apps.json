@@ -1,7 +1,11 @@
 {
-  "version": 3,
+  "version": 4,
   "brand": {
-    "title": "Sanghyuk Moon",
+    "title": {
+      "ko": "안녕하세요,\n문상혁입니다.",
+      "en": "Hello,\nI'm Sanghyuk Moon.",
+      "ja": "こんにちは、\nSanghyuk Moonです。"
+    },
     "avatarURL": "https://smallthingsbigmoney.github.io/assets/profile.jpg?v=2",
     "bundledAvatarName": "DeveloperAvatar",
     "subtitle": {
