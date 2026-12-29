@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "brand": {
     "title": {
       "ko": "안녕하세요,\n문상혁입니다.",
@@ -9,9 +9,9 @@
     "avatarURL": "https://smallthingsbigmoney.github.io/assets/profile.jpg?v=2",
     "bundledAvatarName": "DeveloperAvatar",
     "subtitle": {
-      "ko": "거창하진 않아도, 있으면 은근히 편하고 재밌는 앱을 만듭니다.",
-      "en": "Nothing too grand — just quietly handy, fun little apps.",
-      "ja": "大げさじゃないけど、あると地味に便利で楽しいアプリを作っています。"
+      "ko": "거창하진 않아도, 쓰다 보면 은근히 편하고 소소한 재미가 있는 앱을 만들고 있습니다.",
+      "en": "Nothing too grand — just apps that grow quietly handy and bring a little joy as you use them.",
+      "ja": "大げさじゃないけど、使うほど地味に便利でちょっとした楽しさがあるアプリを作っています。"
     },
     "threadsHandle": "@sanghy.uk",
     "threadsURL": "https://www.threads.com/@sanghy.uk",
