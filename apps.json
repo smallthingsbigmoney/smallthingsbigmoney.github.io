@@ -1,11 +1,13 @@
 {
-  "version": 1,
+  "version": 2,
   "brand": {
-    "title": "small things,\nbig money.",
+    "title": "Sanghyuk Moon",
+    "avatarURL": "https://smallthingsbigmoney.github.io/assets/profile.jpg",
+    "bundledAvatarName": "DeveloperAvatar",
     "subtitle": {
-      "ko": "일상의 작은 불편을 가볍게 해결하는 앱을 만듭니다.",
-      "en": "Making simple apps that solve small everyday inconveniences.",
-      "ja": "日常の小さな不便を軽やかに解決するアプリを作っています。"
+      "ko": "거창하진 않아도, 있으면 은근히 편하고 재밌는 앱을 만듭니다.",
+      "en": "Nothing too grand — just quietly handy, fun little apps.",
+      "ja": "大げさじゃないけど、あると地味に便利で楽しいアプリを作っています。"
     },
     "threadsHandle": "@sanghy.uk",
     "threadsURL": "https://www.threads.com/@sanghy.uk",
