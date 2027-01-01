@@ -12,6 +12,7 @@ Sanghyuk Moon이 개발한 iOS 앱들의 **홈 소개, 개인정보 처리방침
 
 | 앱 이름 | 슬러그(폴더) | 개인정보 처리방침 URL | 지원 URL | AdMob |
 | --- | --- | --- | --- | --- |
+| **뭐 먹을까?** *(출시 준비)* | `whattoeat` | https://smallthingsbigmoney.github.io/whattoeat/ | https://smallthingsbigmoney.github.io/whattoeat/support.html | O |
 | **공영주차장** *(임시)* | `gongyoungparking` | https://smallthingsbigmoney.github.io/gongyoungparking/ | https://smallthingsbigmoney.github.io/gongyoungparking/support.html | O |
 | **바로 할 일** | `barotodo` | https://smallthingsbigmoney.github.io/barotodo/ | https://smallthingsbigmoney.github.io/barotodo/support.html | O |
 | **주차 여기** | `parkedhere` | https://smallthingsbigmoney.github.io/parkedhere/ | https://smallthingsbigmoney.github.io/parkedhere/support.html | O |

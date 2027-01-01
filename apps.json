@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "brand": {
     "title": {
       "ko": "안녕하세요,\n문상혁입니다.",
@@ -127,6 +127,27 @@
         "ko": "내 주변 공영주차장 실시간 잔여 면수·요금 안내",
         "en": "Nearby Korean public parking lots with real-time availability and fees",
         "ja": "周辺の公営駐車場の空き状況・料金案内アプリ"
+      }
+    },
+    {
+      "id": "whattoeat",
+      "enabled": false,
+      "appStoreID": null,
+      "appStoreURL": null,
+      "iconURL": "https://smallthingsbigmoney.github.io/whattoeat/app-icon.png",
+      "bundledIconName": "AppIconWhatToEat",
+      "languages": [
+        "ko"
+      ],
+      "name": {
+        "ko": "뭐 먹을까?",
+        "en": "뭐 먹을까?",
+        "ja": "뭐 먹을까?"
+      },
+      "subtitle": {
+        "ko": "고민 끝! 153가지 메뉴 랜덤 추천",
+        "en": "153 meals & random picker for what to eat",
+        "ja": "153種類のメニュー＆ランダムおすすめアプリ"
       }
     }
   ]
